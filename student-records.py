@@ -20,7 +20,7 @@ def get_subject_marks(subjects):
     marks = []
     # For each subject in the tuple, ask for its mark and add it to the list (same order as subjects)
     for subject in subjects: 
-        mark = float(input("Mark for " + subject + "0-100: "))
+        mark = float(input("Mark for " + subject + "(0-100): "))
         #Ask again while the mark is outside 0-100
         while mark < 0 or mark > 100: 
             print("Invalid mark. It must be between 0 and 100.")
@@ -144,7 +144,7 @@ while option != "4":
 
 
     else: 
-        print("Ivalid option." "Choose 1, 2, 3 or 4.")
+        print("Invalid option." "Choose 1, 2, 3 or 4.")
 
     
 
